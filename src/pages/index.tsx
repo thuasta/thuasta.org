@@ -1,5 +1,6 @@
 import {type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
@@ -10,6 +11,7 @@ import Features from '@site/src/data/features';
 import styles from './index.module.css';
 
 function Hero() {
+  const {withBaseUrl} = useBaseUrlUtils();
   return (
     <header className={styles.hero}>
       <Heading as="h1" className={styles.heroTitle}>
@@ -28,7 +30,7 @@ function Hero() {
       </div>
       <img
         className={styles.heroPhoto}
-        src="/img/moments/3.jpg"
+        src={withBaseUrl('/img/moments/3.jpg')}
         alt="2026 暑培现场"
         loading="eager"
       />
@@ -118,6 +120,7 @@ function Departments() {
 }
 
 function Training() {
+  const {withBaseUrl} = useBaseUrlUtils();
   return (
     <section className={styles.section}>
       <Heading as="h2" className={styles.sectionTitle}>
@@ -130,9 +133,9 @@ function Training() {
         </Link>
       </p>
       <div className={styles.photoRow}>
-        <img src="/img/moments/1.jpg" alt="讲师授课" loading="lazy" />
-        <img src="/img/moments/2.jpg" alt="技术栈讲解" loading="lazy" />
-        <img src="/img/moments/4.jpg" alt="实战辅导" loading="lazy" />
+        <img src={withBaseUrl('/img/moments/1.jpg')} alt="讲师授课" loading="lazy" />
+        <img src={withBaseUrl('/img/moments/2.jpg')} alt="技术栈讲解" loading="lazy" />
+        <img src={withBaseUrl('/img/moments/4.jpg')} alt="实战辅导" loading="lazy" />
       </div>
     </section>
   );

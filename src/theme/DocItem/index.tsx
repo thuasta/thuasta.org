@@ -2,6 +2,7 @@ import React, { type ReactNode } from 'react';
 import clsx from 'clsx';
 import { useAllDocsData } from '@docusaurus/plugin-content-docs/client';
 import Link from '@docusaurus/Link';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import DocItem from '@theme-original/DocItem';
 import type DocItemType from '@theme/DocItem';
 import type { WrapperProps } from '@docusaurus/types';
@@ -19,7 +20,9 @@ type Counterpart = {
 // 各自的根索引页不渲染提示（索引页内已有入口链接）。
 function useCounterpart(docPath: string): Counterpart | null {
   const allDocsData = useAllDocsData();
-  const normalized = docPath.replace(/\/$/, '');
+  const { siteConfig: { baseUrl } } = useDocusaurusContext();
+  const path = docPath.startsWith(baseUrl) ? `/${docPath.slice(baseUrl.length)}` : docPath;
+  const normalized = path.replace(/\/$/, '');
   let baseId: string | null = null;
   let kind: Counterpart['kind'] | null = null;
   if (

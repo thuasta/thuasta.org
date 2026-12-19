@@ -1,4 +1,4 @@
-# thuasta.org
+# [thuasta.org](https://thuasta.github.io/thuasta.org/)
 
 使用 [Docusaurus](https://docusaurus.io/zh-CN/) 构建，自动化系学生科协搭建的文档站点。
 

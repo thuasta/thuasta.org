@@ -10,12 +10,14 @@ import type * as Preset from '@docusaurus/preset-classic';
 import type { Options as DocsOptions } from '@docusaurus/plugin-content-docs';
 import type { Options as BlogOptions } from '@docusaurus/plugin-content-blog';
 
+const baseUrl = '/thuasta.org/';
+
 export default {
   title: '清华大学自动化系学生科协',
   tagline: '赛事 · 培训 · 技术文档 —— 清华大学自动化系学生科技社群',
   favicon: 'img/favicon.ico',
-  url: 'https://thuasta.org',
-  baseUrl: '/',
+  url: 'https://thuasta.github.io',
+  baseUrl,
   organizationName: 'thuasta',
   projectName: 'thuasta.org',
   trailingSlash: true,
@@ -100,7 +102,7 @@ export default {
     },
     announcementBar: {
       id: 'announcement-2026-07',
-      content: '🚀 <b><a href="/docs/summer_training/2026/vibe_coding/">2026 暑培开讲了，第一课 Vibe Coding →</a></b>',
+      content: `🚀 <b><a href="${baseUrl}docs/summer_training/2026/vibe_coding/">2026 暑培开讲了，第一课 Vibe Coding →</a></b>`,
     },
     navbar: {
       hideOnScroll: true,

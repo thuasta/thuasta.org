@@ -1,5 +1,6 @@
 import {type ReactNode, useState} from 'react';
 import Link from '@docusaurus/Link';
+import {useBaseUrlUtils} from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 
 import styles from './styles.module.css';
@@ -231,17 +232,18 @@ function ChevronIcon(): ReactNode {
 }
 
 function Hero(): ReactNode {
+  const {withBaseUrl} = useBaseUrlUtils();
   return (
     <header className={styles.hero}>
       <div className={styles.heroBackdrop} aria-hidden="true">
         <img
           className={styles.heroCoverBack}
-          src="/course/2026/covers/07-minigit-part-two-and-ssh.png"
+          src={withBaseUrl('/course/2026/covers/07-minigit-part-two-and-ssh.png')}
           alt=""
         />
         <img
           className={styles.heroCoverFront}
-          src="/course/2026/covers/01-source-to-executable.png"
+          src={withBaseUrl('/course/2026/covers/01-source-to-executable.png')}
           alt=""
           fetchPriority="high"
         />
@@ -339,6 +341,7 @@ function CourseIntroduction(): ReactNode {
 }
 
 function CourseSyllabus(): ReactNode {
+  const {withBaseUrl} = useBaseUrlUtils();
   return (
     <section className={styles.whiteSection} id="syllabus">
       <div className={styles.sectionGrid}>
@@ -367,7 +370,7 @@ function CourseSyllabus(): ReactNode {
               <div className={styles.lectureBody}>
                 <img
                   className={styles.lectureCover}
-                  src={lecture.cover}
+                  src={withBaseUrl(lecture.cover)}
                   alt={`第 ${lecture.number} 讲课件封面：${lecture.title}`}
                   loading="lazy"
                 />
@@ -380,7 +383,7 @@ function CourseSyllabus(): ReactNode {
                 </div>
                 <a
                   className={styles.downloadLink}
-                  href={lecture.slides}
+                  href={withBaseUrl(lecture.slides)}
                   download>
                   <DownloadIcon />
                   下载讲义

@@ -77,7 +77,7 @@ originalUrl: https://mp.weixin.qq.com/s/CXen-wQAlMKebo_V0NaHEg
 **<center>欢迎关注紫冬科协哔哩哔哩官方号**  
 **[【THUASTA】](https://space.bilibili.com/676450636)**  
 **欢迎关注紫冬科协官方网站**  
-**[https://thuasta.org](https://thuasta.org)**  
+**[https://thuasta.github.io/thuasta.org/](https://thuasta.github.io/thuasta.org/)**<br />
 **获取更多紫冬科创信息~**
 </center>
 

@@ -34,7 +34,7 @@
   width: 24px;
   height: 20px;
   background: currentColor;
-  mask: url('/img/bilibili.svg') center / contain no-repeat;
+  mask: url('../../static/img/bilibili.svg') center / contain no-repeat;
 }
 
 .navbar-bilibili-label {
